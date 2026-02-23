@@ -27,11 +27,9 @@ const config = {
       precompress: false, // Don't pre-compress files
       strict: true, // Fail if any routes can't be prerendered
     }),
-    // The base path is set via environment variable during build
-    // This is configured automatically in .github/workflows/deploy.yml
-    // It's needed because GitHub Pages serves from a subdirectory
+    // GitHub Pages serves from a subdirectory, so we need to set the base path
     paths: {
-      base: process.env.BASE_PATH || '',
+      base: '/component-homework',
       relative: false,
     },
   },

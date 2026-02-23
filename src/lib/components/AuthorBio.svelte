@@ -1,10 +1,11 @@
 <script>
+  import { base } from '$app/paths';
   let { photo, name, title, socialUrl } = $props();
 </script>
 
 <aside class="author-bio">
   {#if photo}
-    <img src={photo} alt={name} class="author-photo" />
+    <img src={base + photo} alt={name} class="author-photo" />
   {/if}
   <div class="author-content">
     <h4 class="author-name">{name}</h4>
