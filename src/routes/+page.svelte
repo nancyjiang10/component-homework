@@ -131,7 +131,6 @@ This is your page!
 
   <!-- Author Bio -->
   <AuthorBio
-    photo="/nancy-jiang.jpg"
     name="Nancy Jiang"
     title="Graphics Reporter"
     socialUrl="https://nancyjiang.com/"
